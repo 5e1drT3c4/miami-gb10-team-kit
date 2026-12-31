@@ -60,6 +60,8 @@ Check that the processor column shows GPU use, the response is meaningful, and t
 
 ## Connect to the required stack
 
+**Route warning for the December 30 kit:** the staged Gemma 4 12B Linux manifest includes a projector. The [v0.1.2 managed Ollama resolver](https://github.com/NVIDIA/NemoClaw/blob/v0.1.2/docs/agents-inference/inference.md) rejects projector layers. The same-host proxy path below is a candidate, not a verified workaround. A standalone model response is not an OpenClaw result. See [the qualification plan](readiness/handoff.md) before relying on this route.
+
 Use the event's prescribed local route. The cached v0.1.2 release uses the v1 documentation, not the older Classic commands. In that release, a possible route is a GB10-local Ollama daemon, the managed Ollama proxy, OpenShell and the OpenClaw harness. Keep the daemon on loopback. Never point the sandbox at a Mac, cloud model or hosted tool.
 
 If authorized to run a new local server, with port 11434 unused and no event daemon, start it on the Dell:

@@ -6,6 +6,8 @@ One shared GB10, two to five teammates, eight hours. This unofficial field guide
 
 > **Joining on build day? Open the [team playbook](docs/team-playbook.md) first.** Do not fork this repository for the submission. Begin with a separate empty repository on the supplied GB10 when the organizers open the build window.
 
+**Preparing before the event?** Start with the [Linux readiness handoff](docs/readiness/handoff.md) and [training track](docs/readiness/training.md). The target is a native OpenClaw tool action inside OpenShell, deployed with NemoClaw on Linux ARM64. This remains unverified. A CLI check, fixture test or direct Ollama reply does not qualify the stack.
+
 ## First five minutes together
 
 1. **Settle access.** Confirm the [open questions](docs/rules.md) with a mentor. Until clarified, keep code, builds, testing and all inference on the GB10. Use laptop terminals only if permitted. No cloud coding agents by default.
@@ -20,6 +22,8 @@ One shared GB10, two to five teammates, eight hours. This unofficial field guide
 | Coordinating teammates | [Roles, branches, remote access and offline fallback](docs/team-playbook.md) |
 | Checking eligibility | [Published rules vs. unanswered questions](docs/rules.md) · [Official event page](https://builderbase.com/event/dell-x-nvidia-ai-hackathon-miami) |
 | At the GB10 console | [First checks and USB recovery](docs/field-guide.md) · [Original USB manifest](docs/usb-baseline.sha256) |
+| Running the first team session | [GB10 preflight and blank build specification](docs/readiness/onsite.md) |
+| Recording validation | [Evidence template](docs/readiness/evidence.md) · [Contributor boundaries](AGENTS.md) |
 | Choosing a model | [DGX OS, NemoClaw, OpenShell, OpenClaw, model tags and storage](docs/stack-and-models.md) |
 | Measuring privacy | [English/Spanish protocol and local dataset rebuild](Privacy-Bench/README.md) · [Blank scorecard](Privacy-Bench/scorecard.csv) |
 | Looking for test cases | [Synthetic dispatch and invoice data](USB/data/README.md) |

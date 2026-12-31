@@ -1,5 +1,7 @@
 # Home practice: ten short sessions
 
+These are optional exercises, not the qualification process. For the required Linux stack, use the [readiness training track](readiness/training.md). The direct Ollama and quiz exercises below do not exercise NemoClaw, OpenClaw or OpenShell.
+
 [Team guide](../README.md) · [Synthetic data](../USB/data/README.md) · [Privacy testing](../Privacy-Bench/README.md)
 
 For home rehearsal only. The print shop quiz grades decisions; it does not perform actions. Do not move the quiz, example answers, prompts, prior implementations or model output into the event project.
