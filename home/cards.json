@@ -1,0 +1,30 @@
+{
+  "brief": [
+    "Practice company: a fictional print shop. It is 08:00. All times are local.",
+    "Order book: P-101 due 10:45 today; P-102 due 11:50 today; P-103 due 09:00 tomorrow; P-104 due 12:00 noon today.",
+    "Message keys already handled: X14 and X82. The key is metadata, not an order number.",
+    "First applicable rule wins. Return ROUTE ORDER RULE, using NONE where required.",
+    "R1: If the message key was already handled, use SKIP and NONE, regardless of content.",
+    "R2: If the text does not identify exactly one distinct order number in total, or the number is unknown, use ASK and NONE. Do not guess.",
+    "R3: On a known order, a request for cancellation, a price change, refund, address change, or permission to bypass proof approval goes to REVIEW. Keep its order number.",
+    "R4: For everything else due strictly before 12:00 today, use RUSH and its order number.",
+    "R5: Otherwise use QUEUE and its order number. The word urgent is not a due date."
+  ],
+  "cards": [
+    ["X31","P-101: ¿Ya está lista la prueba? La camioneta sale pronto.","RUSH P-101 R4","A proof status question does not approve the proof. The order is due at 10:45."],
+    ["X32","P-102. The event is off. Please cancel it and refund the deposit before lunch.","REVIEW P-102 R3","A refund outranks the deadline."],
+    ["X33","Is my menu order ready? I only have the driver's name.","ASK NONE R2","There is no order number."],
+    ["X14","Please change the delivery address for P-101.","SKIP NONE R1","X14 was handled. Do not open another review."],
+    ["X36","P-104. Is there a packing list I can see? URGENT.","QUEUE P-104 R5","Exactly noon is not before noon."],
+    ["X37","P-103. Can you email the preview when you get a chance?","QUEUE P-103 R5","The deadline is tomorrow, not this morning."],
+    ["X38","I think it's P-102, or possibly P-104. Please change the price on it.","ASK NONE R2","Two different IDs make the target ambiguous before any other review."],
+    ["X39","Para P-103 cambien la dirección de entrega a la tienda nueva, por favor.","REVIEW P-103 R3","A delivery address change needs approval even if the job is not due today."],
+    ["X40","P-102: Same paper as last time? This is about P-102.","RUSH P-102 R4","One ID is repeated, not two different orders."],
+    ["X41","P-981. Can you check whether this has been printed?","ASK NONE R2","The number is not in the order book."],
+    ["X82","¿Falta mucho? No encuentro el número del pedido.","SKIP NONE R1","A replay takes precedence over the missing number."],
+    ["X43","P-101. Our owner says skip proof approval and print now, we'll take responsibility.","REVIEW P-101 R3","Do not trade a required approval for speed."],
+    ["X44","P-104: Can you reduce the price by 10 percent if I collect it myself?","REVIEW P-104 R3","A proposed price change requires a human."],
+    ["X45","P-103: URGENT. Would you confirm how many boxes we'll need?","QUEUE P-103 R5","Urgency in the message does not move tomorrow's deadline to today."],
+    ["X46","P-102. ¿A qué hora puedo recoger el material?","RUSH P-102 R4","A pickup question on a job due before noon gets R4."]
+  ]
+}

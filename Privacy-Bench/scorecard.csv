@@ -1,0 +1,5 @@
+run,model,digest,quantization,runtime,context,concurrency,split,language,documents,policy,reference_spans,predicted_spans,exact_matches,partial_exposures,unauthorized_outputs,high_risk_leaks,workflow_cases,correct_decisions,blocked_cases,duplicate_actions,cold_ms,warm_p50_ms,warm_p95_ms,peak_memory_gib,review_required,notes
+baseline,,,,,,,practice,English,50,,,,,,,,,,,,,,,,,
+baseline,,,,,,,practice,Spanish,50,,,,,,,,,,,,,,,,,
+finalist,,,,,,,holdout,English,50,,,,,,,,,,,,,,,,,
+finalist,,,,,,,holdout,Spanish,50,,,,,,,,,,,,,,,,,

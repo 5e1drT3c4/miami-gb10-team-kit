@@ -1,0 +1,13 @@
+work_order,vessel,basin,slip,crew,service_at,service,status,job_usd
+BW-401,Lucero,Coral,C14,A,2027-01-11T06:15:00-05:00,Washdown,scheduled,185
+BW-402,Blue Hour,Palm,A07,B,2027-01-11T06:30:00-05:00,Detail,scheduled,490
+BW-403,Calypso,Coral,C18,A,2027-01-11T07:45:00-05:00,Washdown,scheduled,155
+BW-404,Sunday Key,Tern,H02,C,2027-01-11T06:00:00-05:00,Canvas service,scheduled,230
+BW-405,Blue Hour,Tern,H12,C,2027-01-11T07:25:00-05:00,Washdown,scheduled,220
+BW-406,Bandera,Palm,A19,B,2027-01-11T09:30:00-05:00,Interior service,scheduled,310
+BW-407,North Light,Reef,R01,D,2027-01-11T06:10:00-05:00,Detail,held,510
+BW-408,Alma,Coral,C22,A,2027-01-11T08:45:00-05:00,Detail,scheduled,440
+BW-409,Second Wind,Reef,R09,D,2027-01-11T09:00:00-05:00,Canvas service,cancelled,240
+BW-410,Mar Abierto,Tern,H16,C,2027-01-11T09:15:00-05:00,Interior service,scheduled,265
+BW-411,Driftwood,Reef,R11,D,2027-01-11T07:00:00-05:00,Washdown,scheduled,190
+BW-412,Mistral,Palm,A31,B,2027-01-11T11:30:00-05:00,Washdown,scheduled,150
